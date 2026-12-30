@@ -5,7 +5,7 @@
 ![Branch NPL Ranking](./assets/branch_npl_ranking.svg)
 
 ## Overview
-End-to-end **Data Engineering & Banking BI** mini-project simulating a daily core-banking batch ingestion pipeline. Raw loan and deposit snapshots containing realistic legacy defects are validated through an automated **Data Quality (DQ) Quarantine Gate**, normalized, and loaded into a relational **Star-Schema Data Warehouse (`SQLite`)** for **SBV Circular 11 Credit Risk (NPL)** and **CASA / LDR** reporting.
+End-to-end **Data Engineering & Banking BI** mini-project simulating a daily core-banking batch ingestion pipeline. Raw loan and deposit snapshots containing realistic legacy defects are validated through an automated **Data Quality (DQ) Quarantine Gate**, normalized, and loaded into a relational **Star-Schema Data Warehouse (`SQLite`)** for **SBV Circular 31/2024 Credit Risk (NPL)** and **CASA / LDR** reporting.
 
 ## Architecture & Star Schema
 * **Fact Table:** `fact_banking_accounts` (balance, days past due `DPD`, SBV 5-group loan classification, NPL flag, interest & fee income)
@@ -25,7 +25,7 @@ Uses **CTEs** and **Window Functions** (`DENSE_RANK()`, `LAG()`, `SUM() OVER ()`
 1. Branch-level **Non-Performing Loan (NPL %)** ranking (`BR06 Can Tho` highest at **9.35%** vs. `BR04 Hanoi Cau Giay` lowest at **3.68%**).
 2. **CASA Ratio (%)** and **Loan-to-Deposit Ratio (LDR %)** liquidity monitoring.
 3. Monthly Net Interest & Fee Operating Income **MoM Growth (%)** via `LAG()`.
-4. **SBV 5-Group Credit Risk Matrix** (86.48% Group 1 Standard, 7.04% Group 2 Special Mention, 6.49% Groups 3–4 NPL).
+4. **SBV 5-Group Credit Risk Matrix** (86.31% Group 1 Standard, 7.20% Group 2 Special Mention, 6.49% Groups 3–4 NPL).
 
 ## Quick Start (Zero External Dependencies — Python 3.12+)
 ```bash
@@ -37,4 +37,3 @@ python -m unittest discover -s tests -v
 * [bank-risk-analytics](https://github.com/nguyenisnotwibu/bank-risk-analytics) — DuckDB Star-Schema & loan risk analysis on 1.08M Czech bank transactions
 * [bank-marketing-sql](https://github.com/nguyenisnotwibu/bank-marketing-sql) — SQL campaign conversion analytics across 41,188 customers
 * [credit-risk-woe-scorecard](https://github.com/nguyenisnotwibu/credit-risk-woe-scorecard) — WoE/IV Credit Scorecard (300–850 PDO=50) & Boosted Ensemble
-* [digital-banking-casa-ba-funnel](https://github.com/nguyenisnotwibu/digital-banking-casa-ba-funnel) — Digital Banking eKYC Funnel, CASA Churn Engine & Agile BRD

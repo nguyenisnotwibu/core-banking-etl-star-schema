@@ -92,15 +92,15 @@
   "sbv_loan_groups": [
     {
       "sbv_loan_group": "Group 1 - Standard",
-      "loan_accounts": 6988,
-      "exposure_bn_vnd": 3153.83,
-      "portfolio_share_pct": 86.48
+      "loan_accounts": 6981,
+      "exposure_bn_vnd": 3147.92,
+      "portfolio_share_pct": 86.31
     },
     {
       "sbv_loan_group": "Group 2 - Special Mention",
-      "loan_accounts": 648,
-      "exposure_bn_vnd": 256.6,
-      "portfolio_share_pct": 7.04
+      "loan_accounts": 655,
+      "exposure_bn_vnd": 262.51,
+      "portfolio_share_pct": 7.2
     },
     {
       "sbv_loan_group": "Group 3 - Substandard (NPL)",

@@ -169,10 +169,10 @@ def parse_currency_vnd(raw_val: str):
 
 
 def classify_sbv_loan_group(dpd: int, category: str) -> str:
-    """Classify credit accounts following Vietnamese SBV 5-group standard (Circular 11)."""
+    """Classify credit accounts following Vietnamese SBV 5-group standard (Circular 31/2024)."""
     if category != "Credit":
         return "N/A (Deposit)"
-    if dpd <= 10:
+    if dpd < 10:
         return "Group 1 - Standard"
     if dpd <= 90:
         return "Group 2 - Special Mention"
@@ -423,7 +423,7 @@ FROM monthly_rev
 ORDER BY year_month;
 """,
     "03_sbv_loan_classification_matrix": """
--- Query 3: Loan Portfolio Breakdown by SBV 5-Group Credit Classification (Circular 11)
+-- Query 3: Loan Portfolio Breakdown by SBV 5-Group Credit Classification (Circular 31/2024)
 SELECT
     f.sbv_loan_group,
     COUNT(f.account_id) AS loan_accounts,

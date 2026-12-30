@@ -30,6 +30,14 @@ class TestCoreBankingETL(unittest.TestCase):
         conn.close()
         self.assertEqual(orphans, 0)
 
+    def test_sbv_loan_group_boundaries(self) -> None:
+        sys.path.insert(0, str(ROOT / "src"))
+        from etl_pipeline import classify_sbv_loan_group
+
+        expected = {0: 1, 9: 1, 10: 2, 90: 2, 91: 3, 180: 3, 181: 4, 360: 4, 361: 5}
+        for dpd, group in expected.items():
+            self.assertTrue(classify_sbv_loan_group(dpd, "Credit").startswith(f"Group {group} "), dpd)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -53,7 +53,7 @@ FROM monthly_rev
 ORDER BY year_month;
 
 
--- Query 3: Loan Portfolio Breakdown by SBV 5-Group Credit Classification (Circular 11)
+-- Query 3: Loan Portfolio Breakdown by SBV 5-Group Credit Classification (Circular 31/2024)
 SELECT
     f.sbv_loan_group,
     COUNT(f.account_id) AS loan_accounts,
