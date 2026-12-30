@@ -1,0 +1,118 @@
+{
+  "etl_audit": {
+    "raw_rows_ingested": 12610,
+    "clean_rows_loaded": 12270,
+    "quarantined_rows": 340,
+    "dq_pass_rate_pct": 97.3,
+    "quarantine_breakdown": {
+      "INVALID_CALENDAR_DATE": 46,
+      "NON_POSITIVE_OR_CORRUPT_BALANCE": 88,
+      "DUPLICATE_ACCOUNT_ID": 110,
+      "MISSING_BRANCH_FOREIGN_KEY": 96
+    },
+    "format_standardizations": {
+      "currency_strings_cleaned": 2222,
+      "non_iso_dates_normalized": 3647
+    },
+    "dimensions_loaded": {
+      "dim_customer": 3649,
+      "dim_branch": 6,
+      "dim_product": 6,
+      "dim_date": 334
+    }
+  },
+  "branch_npl_ranking": [
+    {
+      "branch_code": "BR06",
+      "branch_name": "Can Tho - Ninh Kieu",
+      "region": "Mekong",
+      "loan_portfolio_bn_vnd": 615.28,
+      "deposit_portfolio_bn_vnd": 358.42,
+      "npl_ratio_pct": 9.35,
+      "casa_ratio_pct": 51.09,
+      "ldr_pct": 171.66,
+      "risk_rank": 1
+    },
+    {
+      "branch_code": "BR03",
+      "branch_name": "Hanoi - Hoan Kiem HQ",
+      "region": "North",
+      "loan_portfolio_bn_vnd": 596.24,
+      "deposit_portfolio_bn_vnd": 380.52,
+      "npl_ratio_pct": 7.56,
+      "casa_ratio_pct": 51.48,
+      "ldr_pct": 156.69,
+      "risk_rank": 2
+    },
+    {
+      "branch_code": "BR05",
+      "branch_name": "Da Nang - Hai Chau",
+      "region": "Central",
+      "loan_portfolio_bn_vnd": 588.1,
+      "deposit_portfolio_bn_vnd": 385.94,
+      "npl_ratio_pct": 7.2,
+      "casa_ratio_pct": 53.18,
+      "ldr_pct": 152.38,
+      "risk_rank": 3
+    },
+    {
+      "branch_code": "BR02",
+      "branch_name": "HCMC - Thu Duc TechHub",
+      "region": "South",
+      "loan_portfolio_bn_vnd": 636.55,
+      "deposit_portfolio_bn_vnd": 346.42,
+      "npl_ratio_pct": 5.56,
+      "casa_ratio_pct": 51.94,
+      "ldr_pct": 183.75,
+      "risk_rank": 4
+    },
+    {
+      "branch_code": "BR01",
+      "branch_name": "HCMC - Saigon Center",
+      "region": "South",
+      "loan_portfolio_bn_vnd": 626.67,
+      "deposit_portfolio_bn_vnd": 320.48,
+      "npl_ratio_pct": 5.55,
+      "casa_ratio_pct": 44.82,
+      "ldr_pct": 195.54,
+      "risk_rank": 5
+    },
+    {
+      "branch_code": "BR04",
+      "branch_name": "Hanoi - Cau Giay Digital",
+      "region": "North",
+      "loan_portfolio_bn_vnd": 584.22,
+      "deposit_portfolio_bn_vnd": 346.76,
+      "npl_ratio_pct": 3.68,
+      "casa_ratio_pct": 48.13,
+      "ldr_pct": 168.48,
+      "risk_rank": 6
+    }
+  ],
+  "sbv_loan_groups": [
+    {
+      "sbv_loan_group": "Group 1 - Standard",
+      "loan_accounts": 6988,
+      "exposure_bn_vnd": 3153.83,
+      "portfolio_share_pct": 86.48
+    },
+    {
+      "sbv_loan_group": "Group 2 - Special Mention",
+      "loan_accounts": 648,
+      "exposure_bn_vnd": 256.6,
+      "portfolio_share_pct": 7.04
+    },
+    {
+      "sbv_loan_group": "Group 3 - Substandard (NPL)",
+      "loan_accounts": 177,
+      "exposure_bn_vnd": 83.15,
+      "portfolio_share_pct": 2.28
+    },
+    {
+      "sbv_loan_group": "Group 4 - Doubtful (NPL)",
+      "loan_accounts": 371,
+      "exposure_bn_vnd": 153.47,
+      "portfolio_share_pct": 4.21
+    }
+  ]
+}
